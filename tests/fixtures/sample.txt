@@ -1,0 +1,12 @@
+This is a sample text file used for testing document ingestion.
+
+It contains multiple paragraphs to verify chunking behaviour.
+
+The quick brown fox jumps over the lazy dog. This sentence is repeated several times
+to produce enough text for meaningful chunk boundaries.
+
+The quick brown fox jumps over the lazy dog. This sentence is repeated several times
+to produce enough text for meaningful chunk boundaries.
+
+The quick brown fox jumps over the lazy dog. This sentence is repeated several times
+to produce enough text for meaningful chunk boundaries.
